@@ -27,5 +27,5 @@ SantaExchange is released under the following license:
 ***********************************************************************/
 ```
 
-See also: a general discussion in [`README.license`](https://bitbucket.org/cedarsolutions/santa-exchange/src/tip/doc/README.license?at=default) about choice of license.
+See also: a general discussion in `README.license`.
 

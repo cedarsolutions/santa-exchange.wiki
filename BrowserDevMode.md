@@ -10,8 +10,7 @@ As of Firefox 27 (in early 2014), the GWT Developer Plugin no longer works in Fi
 
 The reason the plugin no longer works in Firefox is that the Firefox C++ binary interface changed, removing certain features the plugin requires.  Per this [Google Groups posting](https://groups.google.com/forum/#!topic/google-web-toolkit/QSEjbhhHB4g), those features will not be put back.
 
-In Chrome, all plugins which use the NPAPI plugin architecture were "unpublished" in September 2014, and Google intends to remove the related interfaces from the browser.  See [this bug](https://code.google.com/p/google-web-toolkit/issues/detail?id=7778) for a discussion.  You can also see [these](https://docs.google.com/a/google.com/presentation/d/1DTWZ_06dQsTPhinIwzHSdoPMndRr92wpZoZWicK97YQ/edit?pli=1#slide=id.g29754e903_00)
-[slides](https://docs.google.com/a/google.com/presentation/d/1DTWZ_06dQsTPhinIwzHSdoPMndRr92wpZoZWicK97YQ/edit?pli=1#slide=id.g29754e903_036).
+In Chrome, all plugins which use the NPAPI plugin architecture were "unpublished" in September 2014, and Google intends to remove the related interfaces from the browser.  
 
 ## The Workarounds
 

@@ -17,7 +17,7 @@ In the user interface, I initially struggled to understand how to limit certain 
 
 In [Mvp4g](http://code.google.com/p/mvp4g/), the recommended approach is to create separate modules for separate areas of the site.  Then, each module can implement an EventFilter with the rules in it.  You can't rely on this kind of filter to protect your back-end services (RPCs), but it's about as good as you're going to get for code being executed in the client browser.
 
-In the end, I implemented an abstract [`ModuleSessionEventFilter`](https://bitbucket.org/cedarsolutions/cedar-common/src/tip/gwt/com/cedarsolutions/client/gwt/module/ModuleSessionEventFilter.java?at=default) class that gets extended for each module (for instance [`AdminEventFilter`](https://bitbucket.org/cedarsolutions/santa-exchange/src/tip/src/com/cedarsolutions/santa/client/admin/AdminEventFilter.java?at=default) for the admin module).  This filter relies on a singleton [`ClientSession`](https://bitbucket.org/cedarsolutions/santa-exchange/src/tip/src/com/cedarsolutions/santa/shared/domain/ClientSession.java?at=default) object.
+In the end, I implemented an abstract `ModuleSessionEventFilter` class that gets extended for each module (for instance `AdminEventFilter` for the admin module).  This filter relies on a singleton `ClientSession` object.
 
 It took me a while to get it all working, but now that the frameworks are built, it's easy to add new modules and restrict them to a given role.
 
@@ -25,7 +25,7 @@ It took me a while to get it all working, but now that the frameworks are built,
 
 In the end, I decided to use [GWT-SL](https://github.com/ggeorgovassilis/gwt-sl) to map Spring services as RPCs.  As a result, I was able use Spring security to protect my RPCs.  Spring also provides all of the session-related functionality.
 
-I had to implement my own authentication provider to map GAE credentials into the Spring infrastructure.  All of this functionality is found in the [`com.cedarsolutions.wiring.gae.security`](https://bitbucket.org/cedarsolutions/cedar-common/src/tip/gae/com/cedarsolutions/wiring/gae/security/?at=default) package.  I based it on the instructions in the article [Spring Security in Google AppEngine](http://blog.springsource.com/2010/08/02/spring-security-in-google-app-engine).
+I had to implement my own authentication provider to map GAE credentials into the Spring infrastructure.  All of this functionality is found in the `com.cedarsolutions.wiring.gae.security` package.  I based it on the instructions in the article [Spring Security in Google AppEngine](http://blog.springsource.com/2010/08/02/spring-security-in-google-app-engine).
 
 Although any Spring service can be mapped as an RPC, I have decided to treat RPCs specially.  There's a separate interface package only for RPCs, and only methods useful to clients are exposed in the interface.  This helps limit my risk.
 

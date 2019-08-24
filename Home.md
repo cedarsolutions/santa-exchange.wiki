@@ -6,31 +6,21 @@ _Note: As of June 2018, this code is unmaintained.  It was originally written st
 
 A "Secret Santa" exchange is a party where people get together to exchange surprise gifts.  The gift assignments are secret, and the gifts are usually fairly small.
 
-santa-exchange.appspot.com was a Java-based [Google Web Toolkit (GWT v2)](http://code.google.com/webtoolkit/) web site built using the [Mvp4g](https://code.google.com/p/mvp4g/) framework.  It runs on [Google AppEngine (GAE)](http://code.google.com/appengine/). The web site lets users manage a gift exchange and send invitations via email.  The project was originally maintained at [Google Code](https://code.google.com/p/santa-exchange/), but moved here to BitBucket when Google announced retirement of the Google Code service.
+santa-exchange.appspot.com was a Java-based [Google Web Toolkit (GWT v2)](http://code.google.com/webtoolkit/) web site built using the [Mvp4g](https://code.google.com/p/mvp4g/) framework.  It runs on [Google AppEngine (GAE)](http://code.google.com/appengine/). The web site lets users manage a gift exchange and send invitations via email.  The project was originally maintained at Google Code, but moved here to BitBucket when Google announced retirement of the Google Code service, and from there to GitHub when BitBucket announced the retirement of their Mercurial hosting option.
 
 This project is intended to provide a solid foundation for use in building other web sites, and I've used it for that purpose myself in both personal and professional projects.
 
 Although the application is pretty small from an end-user perspective, all of the important underlying frameworks have been implemented and thoroughly tested.  My goal was to demonstrate all of the features needed in an enterprise-quality software project. I chose to implement Secret Santa functionality because I am comfortable with the problem domain, which is limited in scope.  This allowed me to focus on the design patterns and frameworks rather than the problem domain.
 
-A major result of this effort was the [CedarCommon](https://bitbucket.org/cedarsolutions/cedar-common) project, a library of common Java functionality.  Between the two of them, CedarCommon and SantaExchange provide a good example of how to build a solid GWT application using [Mvp4g](https://code.google.com/p/mvp4g/).
+A major result of this effort was the CedarCommon project, a library of common Java functionality.  Between the two of them, CedarCommon and SantaExchange provide a good example of how to build a solid GWT application using [Mvp4g](https://code.google.com/p/mvp4g/).
 
 ## Available Documentation
 
 See the  [Table of Contents](#markdown-header-table-of-contents) at the bottom of this page for a list of other wiki pages related to SantaExchange.
 
-## Revision Control
-
-The code is managed in a Mercurial repository hosted on BitBucket:
-
-| **Project** | **Mercurial URL** | **Description** |
-|:------------|:------------------|:----------------|
-| SantaExchange | https://bitbucket.org/cedarsolutions/santa-exchange | Java source code for the GWT web site |
-
-Shared functionality tied to [CedarCommon](https://bitbucket.org/cedarsolutions/cedar-common) is kept in a separate Mercurial repository.
-
 ## System Architecture
 
-The source code is divided into two projects: [CedarCommon](https://bitbucket.org/cedarsolutions/cedar-common) provides common functionality shared with other web applications.  SantaExchange ([code](https://bitbucket.org/cedarsolutions/santa-exchange/src), [javadoc](http://cedarsolutions.bitbucket.io/javadoc/santa-exchange/SantaExchange/index.html)) implements the actual GWT web site.
+The source code is divided into two projects: CedarCommon provides common functionality shared with other web applications.  SantaExchange implements the actual GWT web site.
 
 Both CedarCommon and SantaExchange are [Eclipse](http://www.eclipse.org/) projects, targeted at Java 6 and Eclipse 4.  Both projects are managed using [Gradle 2](http://www.gradle.org/) and [Maven](http://maven.apache.org/).  It's easier to work with SantaExchange using the [Google Plugin for Eclipse](http://code.google.com/eclipse/), but it's not necessary to have the plugin (or even Eclipse, for that matter).
 

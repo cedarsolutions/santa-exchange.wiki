@@ -4,15 +4,7 @@
 
 Once you have finished with the procedure in [[DevelopmentEnvironment]], you're ready to work with the source code.
 
-The source code is in a [Mercurial](http://mercurial.selenic.com/) repository provided by BitBucket. See the project home page for more information about the Mercurial repository URLs.  You really only need one Eclipse project: SantaExchange.  If you want, you can also get the [CedarCommon](https://bitbucket.org/cedarsolutions/cedar-common) code -- follow the instructions there if you are interested.
-
-In the simplest case (with a command-line Mercurial client), you'll do something like this:
-
-```
-hg clone https://bitbucket.org/cedarsolutions/santa-exchange
-```
-
-On Windows, the easiest way to do this is from TortoiseHg.  Right click and select the **Tortoise Hg > Clone ...**  context menu.  I think it works best to clone these projects right into your Eclipse workspace folder on disk.
+The source code is in a [Mercurial](http://mercurial.selenic.com/) repository provided by BitBucket. See the project home page for more information about the Mercurial repository URLs.  You really only need one Eclipse project: SantaExchange.  If you want, you can also get the CedarCommon code -- follow the instructions there if you are interested.
 
 Once the project has been cloned, open a command prompt.  In the source directory, execute:
 

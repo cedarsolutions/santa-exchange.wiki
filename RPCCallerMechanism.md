@@ -94,7 +94,7 @@ This is what the `DeleteRegisteredUsersCaller` looks like:
     }
 ```
 
-The parent class [`StandardRpcCaller`](https://bitbucket.org/cedarsolutions/santa-exchange/src/tip/src/com/cedarsolutions/santa/client/rpc/util/StandardRpcCaller.java?at=default) uses the`invokeRpcMethod()` method as a hook, and implements the various standard policies like logging, retries, etc.  The guts of the implementation can be found in the [`AbstractRpcCaller`](https://bitbucket.org/cedarsolutions/cedar-common/src/tip/gwt/com/cedarsolutions/client/gwt/rpc/util/AbstractRpcCaller.java?at=default) and [`RpcCallback`](https://bitbucket.org/cedarsolutions/cedar-common/src/tip/gwt/com/cedarsolutions/client/gwt/rpc/util/RpcCallback.java?at=default) classes.  All the `StandardRpcCaller` does is override a bunch of methods to specialize the implementation for use by SantaExchange.
+The parent class `StandardRpcCaller` uses the`invokeRpcMethod()` method as a hook, and implements the various standard policies like logging, retries, etc.  The guts of the implementation can be found in the `AbstractRpcCaller` and `RpcCallback` classes.  All the `StandardRpcCaller` does is override a bunch of methods to specialize the implementation for use by SantaExchange.
 
 The resulting code looks a little unusual -- especially compared to the many minimalist GWT examples you find out there -- but ends up being fairly easy to read and unit test.  It's a little disappointing that the actual RPC method invocation isn't quite as obvious any more, but I think the advantages of the Caller Pattern outweigh that disadvantage.
 
